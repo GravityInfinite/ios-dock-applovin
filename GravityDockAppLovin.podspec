@@ -8,7 +8,7 @@
 
 Pod::Spec.new do |spec|
   spec.name         = "GravityDockAppLovin"
-  spec.version      = "1.0.0"
+  spec.version      = "13.7.1.1"
   spec.summary      = "AppLovin MAX 广告变现 SDK 的 GravityDock 适配模块。"
   spec.homepage     = "https://github.com/GravityInfinite/ios-dock-applovin"
   spec.license      = { :type => "MIT", :file => "LICENSE" }
